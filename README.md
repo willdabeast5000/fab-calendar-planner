@@ -1,0 +1,3 @@
+Thanks for checking out my repo! The purpose of this chrome extension is to help people quickly and easily add multiple FAB events to their Google Calendars. 
+
+In the past I have spent a lot of time manually adding events to my calendar, and sometimes I don't add the event correctly, or with the right location. This tool will help you (and me honestly) to add events to our calendars correctly and quickly.
